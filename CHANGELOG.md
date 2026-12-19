@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.1](https://github.com/bamr87/rsa-challenge/compare/rsa-challenge-v0.2.0...rsa-challenge-v0.2.1) (2026-12-19)
+
+
+### Documentation
+
+* **constitution:** record amendment 0002 as ratified by [#2](https://github.com/bamr87/rsa-challenge/issues/2) ([32f2647](https://github.com/bamr87/rsa-challenge/commit/32f264763ddb0f4a9ed2d498c96e85575f3ed82e))
+* **constitution:** record amendment 0002 as ratified by [#2](https://github.com/bamr87/rsa-challenge/issues/2) ([e01f3bc](https://github.com/bamr87/rsa-challenge/commit/e01f3bcd4582a3c9e0df516802a86469476493d6)), closes [#9](https://github.com/bamr87/rsa-challenge/issues/9)
+* **prd:** plan RSA-008 challenge export and RSA-009 practice resources ([0ae900e](https://github.com/bamr87/rsa-challenge/commit/0ae900ec8ffd9b9bf1fabab00f5a200d8799909e))
+* **prd:** plan RSA-008 challenge export and RSA-009 practice resources ([6308861](https://github.com/bamr87/rsa-challenge/commit/6308861eeb3d1cc74a223573e000171be628eb30))
+
 ## [0.2.0](https://github.com/bamr87/rsa-challenge/compare/rsa-challenge-v0.1.0...rsa-challenge-v0.2.0) (2026-11-18)
 
 
